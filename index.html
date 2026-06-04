@@ -26,8 +26,8 @@
         }
 
         h1 {
-            font-size: 2.5rem;
-            margin-bottom: 10px;
+            font-size: 3.5rem;
+            margin-bottom: 15px;
             color: #00ff88;
             text-shadow: 0 0 10px #00ff8855;
         }
@@ -37,7 +37,7 @@
             justify-content: center;
             gap: 40px;
             margin-bottom: 15px;
-            font-size: 1.2rem;
+            font-size: 1.5rem;
         }
 
         .score-board span {
@@ -55,9 +55,9 @@
         }
 
         .instructions {
-            margin-top: 15px;
+            margin-top: 20px;
             color: #888;
-            font-size: 0.9rem;
+            font-size: 1.2rem;
         }
 
         .overlay {
@@ -78,22 +78,22 @@
         }
 
         .overlay h2 {
-            font-size: 2rem;
+            font-size: 2.5rem;
             color: #00ff88;
-            margin-bottom: 15px;
+            margin-bottom: 20px;
         }
 
         .overlay p {
-            font-size: 1.1rem;
-            margin-bottom: 20px;
+            font-size: 1.4rem;
+            margin-bottom: 25px;
         }
 
         .btn {
             background: #00ff88;
             color: #1a1a2e;
             border: none;
-            padding: 12px 30px;
-            font-size: 1.1rem;
+            padding: 15px 40px;
+            font-size: 1.4rem;
             font-family: 'Courier New', monospace;
             font-weight: bold;
             border-radius: 5px;
@@ -112,14 +112,14 @@
 
         .difficulty-selector label {
             display: block;
-            margin-bottom: 10px;
-            font-size: 1rem;
+            margin-bottom: 12px;
+            font-size: 1.2rem;
             color: #ccc;
         }
 
         .difficulty-options {
             display: flex;
-            gap: 8px;
+            gap: 10px;
             justify-content: center;
             flex-wrap: wrap;
         }
@@ -128,8 +128,8 @@
             background: transparent;
             color: #888;
             border: 2px solid #333;
-            padding: 8px 16px;
-            font-size: 0.9rem;
+            padding: 10px 20px;
+            font-size: 1.1rem;
             font-family: 'Courier New', monospace;
             font-weight: bold;
             border-radius: 5px;
@@ -150,9 +150,9 @@
 
         .diff-label {
             display: block;
-            font-size: 0.7rem;
+            font-size: 0.9rem;
             color: #888;
-            margin-top: 8px;
+            margin-top: 10px;
         }
 
         .game-wrapper {
@@ -447,7 +447,7 @@
                 ctx.fillStyle = 'rgba(15, 15, 35, 0.7)';
                 ctx.fillRect(0, 0, canvas.width, canvas.height);
                 ctx.fillStyle = '#00ff88';
-                ctx.font = 'bold 30px Courier New';
+                ctx.font = 'bold 36px Courier New';
                 ctx.textAlign = 'center';
                 ctx.fillText('PAUSED', canvas.width / 2, canvas.height / 2);
             }
